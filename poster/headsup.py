@@ -24,6 +24,7 @@ import post as poster  # noqa: E402
 
 OWNER_MENTION = "@CLSdnBhd"   # GitHub notifies (emails) the owner because of this mention
 WINDOW_MIN = 60               # look for a slot starting within the next hour
+LATE_MIN = 120                # ...or one that passed up to 2 h ago but is still unposted
 
 
 def gh(method, path, body=None):
@@ -83,7 +84,8 @@ def next_post(q, now):
         if p.get("status") != "queued" or not p.get("approved"):
             continue
         slot = poster.parse_slot(p["slot"])
-        if now <= slot <= now + dt.timedelta(minutes=WINDOW_MIN):
+        # GitHub sometimes runs this late: still warn if the slot passed but the post hasn't gone out
+        if now - dt.timedelta(minutes=LATE_MIN) <= slot <= now + dt.timedelta(minutes=WINDOW_MIN):
             return p
     return None
 

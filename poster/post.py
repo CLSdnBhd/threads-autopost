@@ -175,6 +175,83 @@ def pick_due(q, now):
     return due
 
 
+MAX_PER_RUN = 2   # catch up one overdue slot plus the current one if GitHub ran late
+
+
+def still_queued_on_github(post_id):
+    """Last check before publishing: is this post still 'queued' in the latest queue on GitHub?
+    Stops double-posting when an extra/late run or a manual post overlaps. True if it can't check."""
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not (repo and tok):
+        return True
+    import base64
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/contents/queue/queue.json?ref=main",
+                                     headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            latest = json.loads(base64.b64decode(json.loads(r.read())["content"]))
+    except Exception as e:
+        print(f"  (couldn't re-check GitHub queue: {e})")
+        return True
+    p = next((x for x in latest["posts"] if x["id"] == post_id), None)
+    return p is None or p.get("status") == "queued"
+
+
+def post_one(q, post, a):
+    """Validate, honour SKIP, publish. Returns True if it posted."""
+    print(f"Due: {post['id']} ({post['slot']}) - {post.get('listing')} - {len(post['photos'])} photos")
+    problems = validate(post)
+    if problems:
+        post["status"], post["error"] = "error", "; ".join(problems)
+        print("  NOT POSTED: " + post["error"])
+        if not a.dry_run:
+            save_queue(q)
+        return False
+
+    if a.dry_run:
+        print("--- caption ---\n" + post["caption"])
+        print("--- reply ---\n" + post.get("reply", ""))
+        print("--- link ---\n" + post.get("link", ""))
+        print("(dry run: nothing posted)")
+        return False
+
+    token = os.environ.get("THREADS_TOKEN")
+    if not token:
+        sys.exit("THREADS_TOKEN is not set")
+
+    import headsup  # local import: headsup imports this module too
+    try:
+        skip = headsup.skip_requested(post["id"])
+    except Exception as e:  # a GitHub hiccup must never block posting
+        print(f"  (couldn't check for SKIP: {e})")
+        skip = False
+    if skip:
+        post.update(status="skipped", error="Calvin replied SKIP to the heads-up")
+        save_queue(q)
+        print("  SKIPPED: Calvin cancelled this post from the heads-up email")
+        return False
+    if not still_queued_on_github(post["id"]):
+        print("  NOT POSTED: another run already posted it (GitHub queue says so)")
+        return False
+    try:
+        media_id, reply_id, permalink = publish_post(post, token)
+    except Exception as e:  # record the failure so it shows up in the weekly report
+        post["status"], post["error"] = "error", str(e)[:800]
+        save_queue(q)
+        print(f"  FAILED: {e}")
+        return False
+
+    post.update(status="posted", post_id=media_id, reply_id=reply_id, permalink=permalink,
+                posted_at=now_myt().strftime("%Y-%m-%d %H:%M"), error=None)
+    save_queue(q)
+    print(f"  done: {permalink}")
+    try:
+        headsup.close_with_note(post["id"], f"✅ Posted: {permalink}")
+    except Exception as e:
+        print(f"  (couldn't close heads-up: {e})")
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -193,62 +270,30 @@ def main():
             sys.exit(f"{a.id} is not approved yet")
         if post.get("status") == "posted":
             sys.exit(f"{a.id} was already posted: {post.get('permalink')}")
-    else:
-        post = pick_due(q, now)
+        ok = post_one(q, post, a)
+        sys.exit(0 if ok or a.dry_run else 1)
 
-    if not post:
+    failed, done = False, 0
+    while done < MAX_PER_RUN:
+        post = pick_due(q, now_myt())
+        if not post:
+            break
+        if done:
+            time.sleep(90)  # space out catch-up posts
+        before = post.get("status")
+        ok = post_one(q, post, a)
+        if a.dry_run:
+            break
+        done += 1
+        failed = failed or (not ok and post.get("status") == "error")
+        if post.get("status") == before == "queued":
+            break  # nothing changed; avoid looping on the same post
+    if not done:
         print("Nothing due.")
         if not a.dry_run:
             save_queue(q)
-        return
-
-    print(f"Due: {post['id']} ({post['slot']}) - {post.get('listing')} - {len(post['photos'])} photos")
-    problems = validate(post)
-    if problems:
-        post["status"], post["error"] = "error", "; ".join(problems)
-        print("  NOT POSTED: " + post["error"])
-        if not a.dry_run:
-            save_queue(q)
+    if failed:
         sys.exit(1)
-
-    if a.dry_run:
-        print("--- caption ---\n" + post["caption"])
-        print("--- reply ---\n" + post.get("reply", ""))
-        print("--- link ---\n" + post.get("link", ""))
-        print("(dry run: nothing posted)")
-        return
-
-    token = os.environ.get("THREADS_TOKEN")
-    if not token:
-        sys.exit("THREADS_TOKEN is not set")
-
-    import headsup  # local import: headsup imports this module too
-    try:
-        skip = headsup.skip_requested(post["id"])
-    except Exception as e:  # a GitHub hiccup must never block posting
-        print(f"  (couldn't check for SKIP: {e})")
-        skip = False
-    if skip:
-        post.update(status="skipped", error="Calvin replied SKIP to the heads-up")
-        save_queue(q)
-        print("  SKIPPED: Calvin cancelled this post from the heads-up email")
-        return
-    try:
-        media_id, reply_id, permalink = publish_post(post, token)
-    except Exception as e:  # record the failure so it shows up in the weekly report
-        post["status"], post["error"] = "error", str(e)[:800]
-        save_queue(q)
-        print(f"  FAILED: {e}")
-        sys.exit(1)
-
-    post.update(status="posted", post_id=media_id, reply_id=reply_id, permalink=permalink,
-                posted_at=now_myt().strftime("%Y-%m-%d %H:%M"), error=None)
-    save_queue(q)
-    print(f"  done: {permalink}")
-    try:
-        headsup.close_with_note(post["id"], f"✅ Posted: {permalink}")
-    except Exception as e:
-        print(f"  (couldn't close heads-up: {e})")
 
 
 if __name__ == "__main__":

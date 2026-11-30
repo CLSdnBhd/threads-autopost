@@ -6,7 +6,9 @@ name: Heads-up before posting
 on:
   schedule:
     - cron: "30 4 * * *"    # 12:30 PM Malaysia time
+    - cron: "45 4 * * *"    # back-up if GitHub drops the first one
     - cron: "30 11 * * *"   # 7:30 PM Malaysia time
+    - cron: "45 11 * * *"   # back-up
   workflow_dispatch:
 
 permissions:
