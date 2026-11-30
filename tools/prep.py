@@ -123,6 +123,8 @@ def problems_for(p):
             out.append(f"missing {ph}")
         elif os.path.getsize(os.path.join(ROOT, ph)) > 8 * 1024 * 1024:
             out.append(f"{ph} over 8 MB")
+    if p.get("link") and "wa.me/" not in p["link"]:
+        out.append("link must be Calvin's WhatsApp (https://wa.me/60175495418)")
     if p.get("link") and not p["link"].startswith("https://"):
         out.append("link must start with https://")
     for name in dev_names(p.get("listing", "")):

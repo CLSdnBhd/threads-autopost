@@ -147,6 +147,8 @@ def reply_text(post):
 
 def validate(post):
     problems = []
+    if post.get("link") and "wa.me/" not in post["link"]:
+        problems.append(f"link is not Calvin's WhatsApp (wa.me): {post['link']}")
     if len(post.get("caption", "")) > CAPTION_MAX:
         problems.append(f"caption is {len(post['caption'])} chars (max {CAPTION_MAX})")
     if len(reply_text(post)) > CAPTION_MAX:
