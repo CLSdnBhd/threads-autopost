@@ -169,8 +169,22 @@
         "instagram"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {}
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1399840672078130",
+          "permalink": "https://www.facebook.com/reel/1399840672078130",
+          "posted_at": "2026-11-30 20:41"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "17902016499681263",
+          "permalink": "https://www.instagram.com/reel/DgXbYogx--Y/",
+          "posted_at": "2026-11-30 20:41"
+        }
+      },
+      "error": null
     },
     {
       "id": "r-2026-12-01",
