@@ -5,6 +5,8 @@ name: GitHub key renewal reminder
 on:
   schedule:
     - cron: "0 1 10-15 12 *"
+  push:
+    paths: [".github/workflows/key-reminder.yml"]
   workflow_dispatch:
     inputs:
       test:
@@ -19,7 +21,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          IS_TEST: ${{ github.event_name == 'workflow_dispatch' }}
+          IS_TEST: ${{ github.event_name != 'schedule' }}
         run: |
           if [ "$IS_TEST" != "true" ] && [ "$(date -u +%Y)" != "2026" ]; then
             echo "Outside 2026, skipping"; exit 0
