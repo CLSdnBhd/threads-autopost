@@ -207,8 +207,22 @@
         "instagram"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {}
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1177761484934301",
+          "permalink": "https://www.facebook.com/reel/1177761484934301",
+          "posted_at": "2026-12-01 21:40"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18104172257654408",
+          "permalink": "https://www.instagram.com/reel/DgaHC2VhmS1/",
+          "posted_at": "2026-12-01 21:41"
+        }
+      },
+      "error": null
     },
     {
       "id": "r-2026-12-02",
