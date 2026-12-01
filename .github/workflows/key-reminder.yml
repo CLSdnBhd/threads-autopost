@@ -1,0 +1,36 @@
+name: GitHub key renewal reminder
+
+# 9am Malaysia time (01:00 UTC), 10–15 Dec. Runs in the cloud, so the Mac can be off.
+# Delete this file once the key has been renewed.
+on:
+  schedule:
+    - cron: "0 1 10-15 12 *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send a test message now"
+        default: "yes"
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Telegram reminder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          IS_TEST: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          if [ "$IS_TEST" != "true" ] && [ "$(date -u +%Y)" != "2026" ]; then
+            echo "Outside 2026, skipping"; exit 0
+          fi
+          if [ "$IS_TEST" = "true" ]; then
+            TEXT="🧪 Test: your cloud reminder works, even with the Mac off. The real reminders arrive at 9am, 10–15 Dec."
+          else
+            TEXT="⏰ Reminder: your GitHub key (CLSdnBhd) expires on 30 Dec. Renew it now with a 1-year expiry, then tell Claude \"renew my GitHub key\" so it can update the Keychain and the GH_PAT secret. Without it, the Threads and Reels auto-posters can't be updated. (Daily until 15 Dec.)"
+          fi
+          RESP=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=${TEXT}")
+          echo "$RESP" | grep -q '"ok":true' || { echo "Telegram send failed: $RESP"; exit 1; }
+          echo "Sent"
