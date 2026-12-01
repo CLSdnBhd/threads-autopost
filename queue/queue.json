@@ -46,8 +46,8 @@
       "error": null
     },
     {
-      "id": "2026-11-30-pm",
-      "slot": "2026-11-30 20:00",
+      "id": "2026-12-01-pm",
+      "slot": "2026-12-01 20:00",
       "listing": "alaia-titiwangsa",
       "formula": "Kalau aku kaya",
       "photos": [
@@ -62,8 +62,8 @@
       "reply": "Titiwangsa, KL\nFreehold | 1-3 bedrooms + study\nPartially furnished, siap by Q1 2027 ✅\nFrom RM420k ✅\nPM for more details 🫡 or WhatsApp terus 👇",
       "link": "https://wa.me/60175495418",
       "approved": true,
-      "status": "error",
-      "error": "Threads API 400 on me/threads_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17997888435115679 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"APAUG98rYVv22lDJJTiR2C7\"}}"
+      "status": "queued",
+      "note": "Moved from 30 Nov 8 PM (Threads glitch)"
     },
     {
       "id": "2026-12-01-am",
@@ -90,7 +90,7 @@
       "error": null
     },
     {
-      "id": "2026-12-01-pm",
+      "id": "2026-12-01-pm-oaka",
       "slot": "2026-12-01 20:00",
       "listing": "oaka-residences-bukit-jalil",
       "formula": "POV",
@@ -106,7 +106,8 @@
       "reply": "Bukit Jalil, KL\nFreehold | low density, 350 units je\nSebelah golf park, setiap unit ada balcony / lanai ✅\nSiap by 2027 ✅\nFrom RM900k ✅\nPM for more details 🫡 or WhatsApp terus 👇",
       "link": "https://wa.me/60175495418",
       "approved": true,
-      "status": "queued"
+      "status": "skipped",
+      "error": "Bumped for missed Titiwangsa post (Calvin, 1 Dec). Reuse next week."
     },
     {
       "id": "2026-12-02-am",
