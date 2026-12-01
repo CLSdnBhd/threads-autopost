@@ -94,6 +94,19 @@ def photo_url(path):
     return f"https://raw.githubusercontent.com/{repo}/{ref}/{urllib.parse.quote(path)}"
 
 
+def publish_retry(creation_id, token, tries=4):
+    """Publish a ready container. Threads sometimes answers "media not found"
+    (code 24) right after a container says FINISHED (30 Nov 8 PM post), so wait and retry."""
+    for i in range(tries):
+        try:
+            return api("POST", "me/threads_publish", {"creation_id": creation_id}, token)["id"]
+        except RuntimeError as e:
+            if i == tries - 1 or ('"code":24' not in str(e) and "cannot be found" not in str(e)):
+                raise
+            print(f"  publish said media not found, retrying in {15 * (i + 1)}s")
+            time.sleep(15 * (i + 1))
+
+
 def publish_post(post, token):
     photos = post["photos"]
     if not 1 <= len(photos) <= 20:
@@ -117,7 +130,7 @@ def publish_post(post, token):
         }, token)["id"]
 
     wait_ready(cid, token)
-    media_id = api("POST", "me/threads_publish", {"creation_id": cid}, token)["id"]
+    media_id = publish_retry(cid, token)
     print(f"  published main post {media_id}")
 
     reply_id = None
@@ -127,7 +140,7 @@ def publish_post(post, token):
             "media_type": "TEXT", "text": reply_text(post), "reply_to_id": media_id,
         }, token)["id"]
         wait_ready(rid, token)
-        reply_id = api("POST", "me/threads_publish", {"creation_id": rid}, token)["id"]
+        reply_id = publish_retry(rid, token)
         print(f"  published reply {reply_id}")
 
     permalink = api("GET", media_id, {"fields": "permalink"}, token).get("permalink")
