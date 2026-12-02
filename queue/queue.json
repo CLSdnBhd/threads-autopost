@@ -156,7 +156,8 @@
       "reply": "Semenyih, Selangor\nFreehold | tanah 1 ekar, bina rumah sendiri\nGated & guarded, 70% kekal hijau ✅\n35 min ke KLCC, 45 min ke KLIA ✅\nFrom RM5 juta ✅\nPM for more details 🫡 or WhatsApp terus 👇",
       "link": "https://wa.me/60175495418",
       "approved": true,
-      "status": "queued"
+      "status": "error",
+      "error": "GITHUB_REPOSITORY not set; photo URLs need the public repo name"
     },
     {
       "id": "2026-12-03-am",
