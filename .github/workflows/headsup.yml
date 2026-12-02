@@ -9,6 +9,11 @@ on:
     - cron: "45 4 * * *"    # back-up if GitHub drops the first one
     - cron: "30 11 * * *"   # 7:30 PM Malaysia time
     - cron: "45 11 * * *"   # back-up
+  # Exact-time kick: a Claude cloud routine pushes kick/headsup on the minute, because
+  # GitHub's own schedule often starts 30-90 min late. The crons above stay as back-ups.
+  push:
+    branches: [main]
+    paths: ["kick/headsup"]
   workflow_dispatch:
 
 permissions:
@@ -20,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"

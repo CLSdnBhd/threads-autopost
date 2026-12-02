@@ -8,6 +8,11 @@ on:
     - cron: "0 12 * * *"   # 8:00 PM
     - cron: "15 12 * * *"  # 8:15 PM
     - cron: "30 12 * * *"  # 8:30 PM
+  # Exact-time kick: a Claude cloud routine pushes kick/post on the minute, because
+  # GitHub's own schedule often starts 30-90 min late. The crons above stay as back-ups.
+  push:
+    branches: [main]
+    paths: ["kick/post"]
   workflow_dispatch:
     inputs:
       post_id:
@@ -35,6 +40,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
