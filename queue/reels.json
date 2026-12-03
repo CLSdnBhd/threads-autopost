@@ -297,31 +297,8 @@
       "error": null
     },
     {
-      "id": "r-2026-12-04",
-      "slot": "2026-12-04 20:00",
-      "pillar": "listing",
-      "title": "Chancery A · Jalan Ampang under RM450K",
-      "video": "reels/videos/r-2026-12-04.mp4",
-      "caption": "Jalan Ampang… bawah RM450K?! 👀\nLiving room cantik, designer lighting, full kitchen.\nFrom RM430K.\n\nDM aku \"AMPANG\" sebelum habis 📲",
-      "hashtags": [
-        "#jalanampang",
-        "#klcondo",
-        "#rumahpertama",
-        "#hartanahkl",
-        "#propertymalaysia",
-        "#caricalvin"
-      ],
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "approved": true,
-      "status": "queued",
-      "results": {}
-    },
-    {
       "id": "r-2026-12-05-luxe",
-      "slot": "2026-12-05 20:00",
+      "slot": "2026-12-04 20:00",
       "pillar": "listing",
       "title": "Cyberjaya SOHO · luxe 3D walkthrough + walk-in (56s, D'Pulze)",
       "video": "reels/videos/r-2026-12-05-luxe.mp4",
@@ -333,6 +310,29 @@
         "#cyberjaya",
         "#newlaunchkl",
         "#ejenhartanah",
+        "#caricalvin"
+      ],
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "approved": true,
+      "status": "queued",
+      "results": {}
+    },
+    {
+      "id": "r-2026-12-04",
+      "slot": "2026-12-05 20:00",
+      "pillar": "listing",
+      "title": "Chancery A · Jalan Ampang under RM450K",
+      "video": "reels/videos/r-2026-12-04.mp4",
+      "caption": "Jalan Ampang… bawah RM450K?! 👀\nLiving room cantik, designer lighting, full kitchen.\nFrom RM430K.\n\nDM aku \"AMPANG\" sebelum habis 📲",
+      "hashtags": [
+        "#jalanampang",
+        "#klcondo",
+        "#rumahpertama",
+        "#hartanahkl",
+        "#propertymalaysia",
         "#caricalvin"
       ],
       "platforms": [
