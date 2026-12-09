@@ -269,6 +269,11 @@ def main():
 
     token, page_id, ig_id = creds()
     video = os.path.join(ROOT, post["video"])
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ig_ready import ready
+    video, fixes = ready(video)
+    if fixes:
+        print(f"  converted to Instagram format first: {', '.join(fixes)}")
     post.setdefault("results", {})
     for plat in todo:
         try:
