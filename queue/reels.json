@@ -564,8 +564,9 @@
         "instagram"
       ],
       "approved": false,
-      "status": "held",
-      "results": {}
+      "status": "discarded",
+      "results": {},
+      "note": "Calvin: discard this reel (10 Dec)"
     },
     {
       "id": "r-2026-12-08-dcb",
