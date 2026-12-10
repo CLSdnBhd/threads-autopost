@@ -610,18 +610,22 @@
         "instagram"
       ],
       "approved": true,
-      "status": "error",
+      "status": "posted",
       "results": {
         "facebook": {
-          "status": "error",
-          "error": "Meta API 400 on https://graph.facebook.com/v21.0/1452615051269832/video_reels: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ac3xJfYb4MRIHvUQYY5SnnE\"}}"
+          "status": "posted",
+          "id": "2817366222055293",
+          "permalink": "https://www.facebook.com/reel/2817366222055293",
+          "posted_at": "2026-12-10 14:07"
         },
         "instagram": {
-          "status": "error",
-          "error": "Meta API 400 on https://graph.facebook.com/v21.0/17841480275718808/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"A3lYGXcDRSlNfQv2tsiRALa\"}}"
+          "status": "posted",
+          "id": "18353134798259562",
+          "permalink": "https://www.instagram.com/reel/DgweU1-hGS8/",
+          "posted_at": "2026-12-10 14:08"
         }
       },
-      "error": "Meta API 400 on https://graph.facebook.com/v21.0/1452615051269832/video_reels: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ac3xJfYb4MRIHvUQYY5SnnE\"}}; Meta API 400 on https://graph.facebook.com/v21.0/17841480275718808/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"A3lYGXcDRSlNfQv2tsiRALa\"}}"
+      "error": null
     },
     {
       "id": "r-2026-12-11-nextyear",
