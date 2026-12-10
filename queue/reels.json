@@ -668,9 +668,23 @@
         "instagram"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
-      "note": "Calvin approved video + confirmed RM785K price, asked to queue (10 Dec)"
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1433466272108076",
+          "permalink": "https://www.facebook.com/reel/1433466272108076",
+          "posted_at": "2026-12-10 20:16"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18140058889726495",
+          "permalink": "https://www.instagram.com/reel/DgxIiqihwSl/",
+          "posted_at": "2026-12-10 20:17"
+        }
+      },
+      "note": "Calvin approved video + confirmed RM785K price, asked to queue (10 Dec)",
+      "error": null
     }
   ]
 }
