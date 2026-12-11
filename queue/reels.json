@@ -539,9 +539,10 @@
         "facebook",
         "instagram"
       ],
-      "approved": true,
-      "status": "queued",
-      "results": {}
+      "approved": false,
+      "status": "held",
+      "results": {},
+      "note": "11 Dec: Calvin took it out of Sat 12 Dec 20:00; slot to be filled with another reel"
     },
     {
       "id": "r-2026-12-10-cjsoho",
