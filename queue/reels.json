@@ -706,9 +706,23 @@
         "instagram"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
-      "note": "Calvin: \"i love it\" + \"queue it to post on dec 12\" (11 Dec). No time given; 13:00 used because 20:00 already has the approved Cyberjaya Type A reel. | 11 Dec: Calvin moved it to tonight 11 Dec 20:00"
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "2255379715399947",
+          "permalink": "https://www.facebook.com/reel/2255379715399947",
+          "posted_at": "2026-12-11 20:16"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18135738154696290",
+          "permalink": "https://www.instagram.com/reel/DgztTtPqnqD/",
+          "posted_at": "2026-12-11 20:17"
+        }
+      },
+      "note": "Calvin: \"i love it\" + \"queue it to post on dec 12\" (11 Dec). No time given; 13:00 used because 20:00 already has the approved Cyberjaya Type A reel. | 11 Dec: Calvin moved it to tonight 11 Dec 20:00",
+      "error": null
     },
     {
       "id": "r-2026-12-12-cybermap",
