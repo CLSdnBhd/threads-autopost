@@ -563,9 +563,23 @@
         "instagram"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
-      "note": "Calvin: discard this reel (10 Dec) | v4 11 Dec: Calvin asked less shake, more 3D, fly-ins/outs, floating text | v6 11 Dec: Calvin approved dual-key two-tenant cut (Aiman + Mei) for Fri 11 Dec 20:00 | v7 11 Dec: Calvin \"i love it\"; fixed own-door claim (plan shows one inner door) | 11 Dec: Calvin moved it to 12 Dec (swapped with Titiwangsa, 13:00)"
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1669194714142742",
+          "permalink": "https://www.facebook.com/reel/1669194714142742",
+          "posted_at": "2026-12-12 13:08"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18664013644022730",
+          "permalink": "https://www.instagram.com/reel/Dg1hKCjIVf2/",
+          "posted_at": "2026-12-12 13:09"
+        }
+      },
+      "note": "Calvin: discard this reel (10 Dec) | v4 11 Dec: Calvin asked less shake, more 3D, fly-ins/outs, floating text | v6 11 Dec: Calvin approved dual-key two-tenant cut (Aiman + Mei) for Fri 11 Dec 20:00 | v7 11 Dec: Calvin \"i love it\"; fixed own-door claim (plan shows one inner door) | 11 Dec: Calvin moved it to 12 Dec (swapped with Titiwangsa, 13:00)",
+      "error": null
     },
     {
       "id": "r-2026-12-08-dcb",
