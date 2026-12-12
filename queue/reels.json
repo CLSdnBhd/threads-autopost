@@ -757,9 +757,23 @@
         "instagram"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
-      "note": "11 Dec: Calvin \"ok good, queue to post this tomorrow 8pm, i like this\""
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "2279938889599500",
+          "permalink": "https://www.facebook.com/reel/2279938889599500",
+          "posted_at": "2026-12-12 20:16"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "17930494653199966",
+          "permalink": "https://www.instagram.com/reel/Dg2SOJ7N8Q8/",
+          "posted_at": "2026-12-12 20:18"
+        }
+      },
+      "note": "11 Dec: Calvin \"ok good, queue to post this tomorrow 8pm, i like this\"",
+      "error": null
     }
   ]
 }
