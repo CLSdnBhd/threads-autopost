@@ -12,6 +12,8 @@ Each platform is tracked on its own, so a retry only re-posts where it failed.
   python3 poster/reels.py --check      check the Meta token and print the accounts it posts to
 
 Env (GitHub secrets): META_PAGE_TOKEN, FB_PAGE_ID, IG_USER_ID.
+YouTube Shorts (only for reels whose platforms include "youtube"):
+YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (make them with poster/youtube_auth.py).
 Standard library only.
 """
 import argparse
@@ -33,6 +35,7 @@ MYT = dt.timezone(dt.timedelta(hours=8))
 EARLY_MIN, LATE_HOURS = 15, 10
 IG_CAPTION_MAX, IG_TAGS_MAX = 2200, 30
 PLATFORMS = ("facebook", "instagram")
+YT_PRIVACY = os.environ.get("YT_PRIVACY", "public")
 
 
 def now_myt():
@@ -161,6 +164,54 @@ def post_facebook(post, video, token, page_id):
     return vid, f"https://www.facebook.com/reel/{vid}"
 
 
+# ---------------- YouTube Shorts ----------------
+def yt_access_token():
+    cid, sec, rt = (os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    if not (cid and sec and rt):
+        raise RuntimeError("YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN must be set for YouTube")
+    data = urllib.parse.urlencode({"client_id": cid, "client_secret": sec, "refresh_token": rt,
+                                   "grant_type": "refresh_token"}).encode()
+    try:
+        with urllib.request.urlopen("https://oauth2.googleapis.com/token", data, timeout=60) as r:
+            return json.loads(r.read())["access_token"]
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"YouTube token refresh {e.code}: {e.read().decode(errors='replace')[:400]}") from None
+
+
+def yt_title(post):
+    """Short title for the Short: yt_title if set, else the caption's first line. Max 100 chars."""
+    t = (post.get("yt_title") or post["caption"].strip().splitlines()[0]).replace("<", "").replace(">", "").strip()
+    suffix = " #Shorts"
+    return (t[:100 - len(suffix)].rstrip() + suffix) if "#shorts" not in t.lower() else t[:100]
+
+
+def post_youtube(post, video, *_):
+    token = yt_access_token()
+    meta = {
+        "snippet": {"title": yt_title(post), "description": full_caption(post)[:4900],
+                    "tags": [h.lstrip("#") for h in post.get("hashtags", [])] + ["shorts"],
+                    "categoryId": "22", "defaultLanguage": "ms"},
+        "status": {"privacyStatus": YT_PRIVACY, "selfDeclaredMadeForKids": False},
+    }
+    size = os.path.getsize(video)
+    req = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        data=json.dumps(meta).encode(), method="POST", headers={
+            "Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
+            "X-Upload-Content-Length": str(size), "X-Upload-Content-Type": "video/mp4"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            upload_url = r.headers["Location"]
+        with open(video, "rb") as f:
+            put = urllib.request.Request(upload_url, data=f.read(), method="PUT",
+                                         headers={"Content-Type": "video/mp4", "Content-Length": str(size)})
+        with urllib.request.urlopen(put, timeout=900) as r:
+            vid = json.loads(r.read())["id"]
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"YouTube API {e.code}: {e.read().decode(errors='replace')[:600]}") from None
+    return vid, f"https://youtube.com/shorts/{vid}"
+
+
 # ---------------- queue logic ----------------
 def validate(post):
     problems = []
@@ -212,6 +263,12 @@ def check():
     p = call("GET", f"{GRAPH}/{page}", {"fields": "name,username"}, t)
     i = call("GET", f"{GRAPH}/{ig}", {"fields": "username"}, t)
     print(f"Token works. Facebook Page: {p.get('name')} (@{p.get('username')}). Instagram: @{i.get('username')}.")
+    if os.environ.get("YT_REFRESH_TOKEN"):
+        req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet,status&mine=true",
+                                     headers={"Authorization": f"Bearer {yt_access_token()}"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            ch = (json.loads(r.read()).get("items") or [{}])[0]
+        print(f"YouTube works. Channel: {ch.get('snippet', {}).get('title')} ({ch.get('id')}).")
 
 
 def main():
@@ -251,6 +308,8 @@ def main():
             tg(f"⚠️ Reel NOT posted: {post.get('title')}\n{post['error']}\nTell Claude to fix it.")
         sys.exit(1)
     if a.dry_run:
+        if "youtube" in todo:
+            print("--- YouTube title ---\n" + yt_title(post))
         print("--- caption ---\n" + full_caption(post) + "\n(dry run: nothing posted)")
         return
 
@@ -277,7 +336,7 @@ def main():
     post.setdefault("results", {})
     for plat in todo:
         try:
-            fn = post_facebook if plat == "facebook" else post_instagram
+            fn = {"facebook": post_facebook, "instagram": post_instagram, "youtube": post_youtube}[plat]
             mid, link = fn(post, video, token, page_id if plat == "facebook" else ig_id)
             post["results"][plat] = {"status": "posted", "id": mid, "permalink": link,
                                      "posted_at": now_myt().strftime("%Y-%m-%d %H:%M")}

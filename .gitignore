@@ -6,3 +6,4 @@ queue/review.html
 .DS_Store
 __pycache__/
 tools/.venv/
+client_secret*.json
