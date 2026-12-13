@@ -598,7 +598,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "queued",
@@ -805,11 +806,20 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "queued",
-      "results": {},
+      "results": {
+        "youtube": {
+          "status": "posted",
+          "id": "Wl8aCBnt108",
+          "permalink": "https://youtube.com/shorts/Wl8aCBnt108",
+          "posted_at": "2026-12-14 20:00",
+          "note": "uploaded 14 Dec as test, scheduled public 8pm in Studio"
+        }
+      },
       "note": "14 Dec: Calvin \"queue ampang and cyberjaya on dec 14 and 15 at 8pm please on all platforms\". TikTok scheduled manually.",
       "error": null
     },
@@ -829,7 +839,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "queued",
