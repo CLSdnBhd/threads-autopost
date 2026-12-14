@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Upload reels that are already on Facebook/Instagram to YouTube Shorts too.
+"""Upload reels that are already on Facebook/Instagram/TikTok to YouTube Shorts too.
 
 YouTube's free API quota allows about 6 uploads a day (resets 4 PM Malaysia
 time), so this uploads a few per run, oldest first, and leaves room for the
@@ -23,7 +23,7 @@ def todo(q):
     out = []
     for p in sorted(q["posts"], key=lambda x: x["slot"]):
         res = p.get("results", {})
-        on_meta = any(res.get(k, {}).get("status") == "posted" for k in ("facebook", "instagram"))
+        on_meta = any(res.get(k, {}).get("status") == "posted" for k in ("facebook", "instagram", "tiktok"))
         if (p.get("approved") and on_meta and not p.get("yt_skip")
                 and res.get("youtube", {}).get("status") != "posted"
                 and p.get("status") in ("posted", "partial")
@@ -39,7 +39,7 @@ def main():
     a = ap.parse_args()
     q = reels.load_queue()
     left = todo(q)
-    print(f"{len(left)} reels on FB/IG not yet on YouTube")
+    print(f"{len(left)} reels posted elsewhere, not yet on YouTube")
     if a.dry_run:
         for p in left:
             print(f"  {p['slot']}  {p['id']}  {reels.yt_title(p)}")

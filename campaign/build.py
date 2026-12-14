@@ -64,8 +64,8 @@ def main():
     taken = set()
     for p in q["posts"]:
         st = p.get("status")
-        if st in ("skipped", "cancelled", "removed"):
-            continue
+        if st in ("skipped", "cancelled", "removed") or p["id"].startswith("tt-"):
+            continue  # tt- = older TikToks re-uploaded to YouTube only, not campaign posts
         o = over.get(p["id"], {})
         slot = dt.datetime.strptime(p["slot"], "%Y-%m-%d %H:%M")
         date = dt.date.fromisoformat(o["date"]) if o.get("date") else slot.date()
