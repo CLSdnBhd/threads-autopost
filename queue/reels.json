@@ -851,7 +851,7 @@
         "youtube"
       ],
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "results": {
         "youtube": {
           "status": "posted",
@@ -859,6 +859,18 @@
           "permalink": "https://youtube.com/shorts/Wl8aCBnt108",
           "posted_at": "2026-12-14 20:00",
           "note": "uploaded 14 Dec as test, scheduled public 8pm in Studio"
+        },
+        "facebook": {
+          "status": "posted",
+          "id": "1817763432615123",
+          "permalink": "https://www.facebook.com/reel/1817763432615123",
+          "posted_at": "2026-12-14 20:16"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18128117882291715",
+          "permalink": "https://www.instagram.com/reel/Dg7bwqCt2wL/",
+          "posted_at": "2026-12-14 20:17"
         }
       },
       "note": "14 Dec: Calvin \"queue ampang and cyberjaya on dec 14 and 15 at 8pm please on all platforms\". TikTok scheduled manually.",
