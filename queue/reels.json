@@ -18,7 +18,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -34,6 +35,13 @@
           "id": "18119917628074315",
           "permalink": "https://www.instagram.com/reel/DgPpjfThQL6/",
           "posted_at": "2026-11-27 20:11"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "k-S4G2FtLD4",
+          "permalink": "https://youtube.com/shorts/k-S4G2FtLD4",
+          "posted_at": "2026-12-14 13:42",
+          "note": "backfill"
         }
       },
       "error": null
@@ -56,7 +64,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -72,6 +81,13 @@
           "id": "18119383591832898",
           "permalink": "https://www.instagram.com/reel/DgOyCEoxlxX/",
           "posted_at": "2026-11-27 12:06"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "muwREoUmuX8",
+          "permalink": "https://youtube.com/shorts/muwREoUmuX8",
+          "posted_at": "2026-12-14 13:43",
+          "note": "backfill"
         }
       },
       "error": null
@@ -92,7 +108,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -108,6 +125,13 @@
           "id": "17891817522620664",
           "permalink": "https://www.instagram.com/reel/DgSSuOEtyEF/",
           "posted_at": "2026-11-28 20:49"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "pIu5UHdURAM",
+          "permalink": "https://youtube.com/shorts/pIu5UHdURAM",
+          "posted_at": "2026-12-14 13:43",
+          "note": "backfill"
         }
       },
       "error": null
@@ -129,7 +153,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -145,6 +170,13 @@
           "id": "18118238573111768",
           "permalink": "https://www.instagram.com/reel/DgU2RcQRFkl/",
           "posted_at": "2026-11-29 20:39"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "wHyswpw39lM",
+          "permalink": "https://youtube.com/shorts/wHyswpw39lM",
+          "posted_at": "2026-12-14 13:45",
+          "note": "backfill"
         }
       },
       "error": null
@@ -166,7 +198,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -182,6 +215,13 @@
           "id": "17902016499681263",
           "permalink": "https://www.instagram.com/reel/DgXbYogx--Y/",
           "posted_at": "2026-11-30 20:41"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "-I-AxzO2I9w",
+          "permalink": "https://youtube.com/shorts/-I-AxzO2I9w",
+          "posted_at": "2026-12-14 13:45",
+          "note": "backfill"
         }
       },
       "error": null
@@ -368,7 +408,8 @@
           "posted_at": "2026-12-04 13:18"
         }
       },
-      "error": null
+      "error": null,
+      "yt_skip": true
     },
     {
       "id": "r-2026-12-04",

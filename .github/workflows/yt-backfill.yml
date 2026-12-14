@@ -1,0 +1,51 @@
+name: YouTube catch-up (older reels)
+
+on:
+  schedule:
+    # YouTube's daily upload quota resets at 4 PM Malaysia time. Upload 4 older
+    # reels after that, leaving room for the 8 PM reel. Stops by itself when done.
+    - cron: "30 9 * * *"   # 5:30 PM MYT
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "How many to upload"
+        required: false
+        default: "4"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reels-post
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg
+        continue-on-error: true
+        timeout-minutes: 4
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Upload older reels to YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MAX: ${{ inputs.max }}
+        run: python3 poster/yt_backfill.py --max "${MAX:-4}"
+      - name: Save result to queue
+        if: always()
+        run: |
+          git config user.name "threads-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue/reels.json
+          git diff --cached --quiet || (git commit -m "YouTube catch-up: update queue [skip ci]" && git pull --rebase && git push)
