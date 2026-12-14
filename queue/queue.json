@@ -301,8 +301,9 @@
       "reply": "Cyberjaya, Selangor\nFrom RM350k ✅\nPM for more details 🫡 or WhatsApp terus 👇",
       "link": "https://wa.me/60175495418",
       "approved": true,
-      "status": "queued",
-      "note": "Carried over from Mon 7 Dec 1pm (approved too late). Approved by Calvin 7 Dec. This does NOT mean the week of 14 Dec is drafted: still draft the other 13 slots."
+      "status": "error",
+      "note": "Carried over from Mon 7 Dec 1pm (approved too late). Approved by Calvin 7 Dec. This does NOT mean the week of 14 Dec is drafted: still draft the other 13 slots.",
+      "error": "Threads API 500 on me/threads: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
     },
     {
       "id": "2026-12-12-pm-rq",
