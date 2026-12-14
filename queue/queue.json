@@ -301,9 +301,13 @@
       "reply": "Cyberjaya, Selangor\nFrom RM350k ✅\nPM for more details 🫡 or WhatsApp terus 👇",
       "link": "https://wa.me/60175495418",
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "note": "Carried over from Mon 7 Dec 1pm (approved too late). Approved by Calvin 7 Dec. This does NOT mean the week of 14 Dec is drafted: still draft the other 13 slots. | 14 Dec: 1pm hit Threads API 500; Calvin asked to post now (~6pm).",
-      "error": null
+      "error": null,
+      "post_id": "17994381456094981",
+      "reply_id": "18137437384687188",
+      "permalink": "https://www.threads.com/@calvinnnadam/post/Dg7LyyqkSzc",
+      "posted_at": "2026-12-14 17:58"
     },
     {
       "id": "2026-12-12-pm-rq",
