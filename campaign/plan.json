@@ -1,202 +1,207 @@
 {
-  "_about": "Campaign calendar source. 'overrides' = page wording for queued reels (by queue id). 'planned' = rows not in the queue yet; a planned row is hidden once a queued reel takes its date.",
-  "overrides": {
-    "r-2026-12-08": {
-      "cat": "list",
-      "title": "Transit-oriented development (Cyberjaya TOD)",
-      "note": "Posted 12:05pm on Facebook + Instagram. CTA: DM \"TOD\".",
-      "date": "2026-11-27"
-    },
-    "r-2026-12-07": {
-      "cat": "edu",
-      "title": "Loft Park 01 · Never pay rent again",
-      "note": "Posted 8:10pm on Facebook + Instagram. CTA: DM \"LOFT\"."
-    },
-    "r-2026-12-09": {
-      "cat": "recruit",
-      "title": "Sell me this condo",
-      "note": "Century Elites recruitment 01. CTA: DM \"JOIN\"."
-    },
-    "r-2026-12-10": {
-      "cat": "list",
-      "title": "Damansara Heights · Sunday, natural cut",
-      "note": "38s, your clips with Andrew voice-over and small synced subtitles. CTA: DM \"DC\"."
-    },
-    "r-2026-12-12": {
-      "cat": "list",
-      "title": "Cyberjaya shop lots for rent",
-      "note": "From RM5,500/month. CTA: DM \"SHOPLOT\"."
-    },
-    "r-2026-12-01": {
-      "cat": "edu",
-      "title": "Loft Park 02 · Rent vs own",
-      "note": "Education series. CTA: DM \"RUMAH\"."
-    },
-    "r-2026-12-02": {
-      "cat": "list",
-      "title": "Bukit Tunku · RM28M mansion",
-      "note": "53s premium cut with your footage, 14,000 sq ft, freehold, ready to move in. CTA: DM \"LUXURY\"."
-    },
-    "r-2026-12-03": {
-      "cat": "recruit",
-      "title": "Two Mondays",
-      "note": "Century Elites recruitment 02. CTA: DM \"JOIN\"."
-    },
-    "r-2026-12-04": {
-      "cat": "list",
-      "title": "Jalan Ampang under RM450K?!",
-      "note": "57s emotional selling cut: family living room, feng shui kitchen, location, investment. Strong 3D, House 02. From RM430K. CTA: DM \"AMPANG\"."
-    },
-    "r-2026-12-06": {
-      "cat": "edu",
-      "title": "Loft Park 03 · Why Cyberjaya",
-      "note": "Education series. CTA: DM \"CJ400\"."
-    },
-    "r-2026-12-08-dcb": {
-      "cat": "list",
-      "title": "Damansara Heights · luxury + location",
-      "note": "49s with your clips (bedroom, pool, MRT walkway). CTA: DM \"DC\"."
-    },
-    "r-2026-12-09-cjsa": {
-      "cat": "list",
-      "title": "Cyberjaya · serviced apartment walkthrough",
-      "note": "25s walkthrough. CTA: DM \"DPULZE\"."
-    },
-    "r-2026-12-10-cjsoho": {
-      "cat": "list",
-      "title": "Cyberjaya · SOHO investor cut",
-      "note": "36s 3D dual-key cut: gold keys, two tenants, one unit. Extra lunchtime reel, Sat 12 Dec 1pm. CTA: DM \"SOHO\"."
-    },
-    "r-2026-12-05-luxe": {
-      "cat": "list",
-      "title": "Cyberjaya SOHO · luxe 3D walkthrough",
-      "note": "56s: drone reveal, dive into the unit, AI walk-in, 3D room tour, D'Pulze Mall map. Facebook + Instagram + TikTok. CTA: DM \"TOUR\". Approved."
-    },
-    "r-2026-12-07-avan3d": {
-      "cat": "list",
-      "title": "Cyberjaya MRT-linked · 3D tour",
-      "note": "48s: drone over the MRT, dive into the unit, rooms turn like a 3D cube, 3D city map (<100M link bridge, 13 stops to TRX). Facebook + Instagram + TikTok. CTA: DM \"MRT\". Approved."
-    },
-    "r-2026-12-08-dh3d": {
-      "cat": "list",
-      "title": "Damansara Heights · luxury suites 3D",
-      "note": "59s: 3D night-city fly-in to the open lanai, private lift lobby, 4,000+ sq ft, 4 en-suites, 3D location (mall below, MRT bridge). Facebook + Instagram + TikTok. CTA: DM \"DH\". Approved."
-    },
-    "r-2026-12-05-lowbudget": {
-      "cat": "engage",
-      "title": "Low budget V · housewives clip + 3D agent skit",
-      "note": "62s extra reel, Fri 4 Dec 1pm: reunion clip (Hayu credit in caption, word bleeped) → 3D agent: \"low budget [BEEP]… home next to the MRT under RM400K\", Cyberjaya MRT breakdown, outro. Facebook + Instagram + TikTok. CTA: DM \"MRT\". Approved."
-    },
-    "r-2026-12-09-sewa": {
-      "cat": "engage",
-      "title": "Sewa naik lagi?! · landlord skit",
-      "note": "32s animated skit: landlord WhatsApps a rent hike, RM216K over 10 years, keys → buy instead. Extra lunchtime reel, Thu 10 Dec 1pm. Facebook + Instagram. CTA: DM \"SEWA\". Approved."
-    },
-    "r-2026-12-11-nextyear": {
-      "cat": "engage",
-      "title": "Next year, Ma · family chat skit",
-      "note": "32s animated skit: Mak asks every Raya, \"next year\", price climbs RM350K → RM420K, best time is now. Facebook + Instagram. CTA: DM \"RUMAH\". Approved."
-    },
-    "r-2026-12-10-bangsar": {
-      "cat": "list",
-      "title": "Bangsar · 1-bedroom premium",
-      "note": "38.5s premium ad: rent receipts hook, lights-on reveal, price + monthly, LRT map. CTA: DM \"BANGSAR\". Approved."
-    },
-    "r-2026-12-12-titiwangsa": {
-      "cat": "list",
-      "title": "Titiwangsa · home slides out of the tower",
-      "note": "46.5s real 3D: home slides out of the tower, opens up, turns into the real show unit, RM420K, 436 homes. Facebook + Instagram. CTA: DM \"TITIWANGSA\". Approved."
-    },
-    "r-2026-12-12-cybermap": {
-      "cat": "list",
-      "title": "Cyberjaya · real map, day to night",
-      "note": "40.5s real-map 3D: empty land, two towers rise, mall, rooftop pool, sunset to night, show unit, RM377K, 100 early-bird units. Facebook + Instagram + TikTok. CTA: DM \"CYBER\". Approved."
-    }
+ "_about": "Campaign calendar source. 'overrides' = page wording for queued reels (by queue id). 'planned' = rows not in the queue yet; a planned row is hidden once a queued reel takes its date.",
+ "overrides": {
+  "r-2026-12-08": {
+   "cat": "list",
+   "title": "Transit-oriented development (Cyberjaya TOD)",
+   "note": "Posted 12:05pm on Facebook + Instagram. CTA: DM \"TOD\".",
+   "date": "2026-11-27"
   },
-  "planned": [
-    {
-      "date": "2026-12-11",
-      "cat": "bts",
-      "title": "Team night (your clips)",
-      "note": "Natural cut, light text. Send your clips.",
-      "status": "film"
-    },
-    {
-      "date": "2026-12-12",
-      "cat": "list",
-      "title": "Bukit Tunku · what does RM28M get you?",
-      "note": "Longer cut. CTA: DM \"LUXURY\".",
-      "status": "make"
-    },
-    {
-      "date": "2026-12-13",
-      "cat": "engage",
-      "title": "Sewa atau beli? (your clips)",
-      "note": "Poll / Q&A. Send your clips.",
-      "status": "film"
-    },
-    {
-      "date": "2026-12-14",
-      "cat": "edu",
-      "title": "Loft Park 05 · Three mistakes",
-      "note": "Education series. Check: names the development.",
-      "status": "make"
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "recruit",
-      "title": "The payslip",
-      "note": "Century Elites recruitment 03. Needs the new end card first.",
-      "status": "make"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "list",
-      "title": "Cyberjaya shop lots · open your own shop in 2027",
-      "note": "Longer cut. CTA: DM \"SHOPLOT\".",
-      "status": "make"
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "bts",
-      "title": "Open: viewing day, team, new listings",
-      "note": "Kept free for your own clips and new listings.",
-      "status": "film"
-    },
-    {
-      "date": "2026-12-21",
-      "cat": "edu",
-      "title": "Loft Park 04 · Your home pays you",
-      "note": "Education series. Check: names the development.",
-      "status": "make"
-    },
-    {
-      "date": "2026-12-23",
-      "cat": "recruit",
-      "title": "The rookie",
-      "note": "Century Elites recruitment 04. Needs the new end card first.",
-      "status": "make"
-    },
-    {
-      "date": "2026-12-25",
-      "cat": "bts",
-      "title": "Christmas (your clips)",
-      "note": "Send clips.",
-      "status": "film"
-    },
-    {
-      "date": "2026-12-31",
-      "cat": "edu",
-      "title": "Loft Park 06 · What if you waited",
-      "note": "New Year's Eve: \"another year of rent?\" Check: names the development.",
-      "status": "make"
-    },
-    {
-      "date": "2027-01-01",
-      "cat": "recruit",
-      "title": "Wake-up call",
-      "note": "New year, new career. Needs the new end card; \"POLYGON!\" chant to change?",
-      "status": "make"
-    }
-  ]
+  "r-2026-12-07": {
+   "cat": "edu",
+   "title": "Loft Park 01 · Never pay rent again",
+   "note": "Posted 8:10pm on Facebook + Instagram. CTA: DM \"LOFT\"."
+  },
+  "r-2026-12-09": {
+   "cat": "recruit",
+   "title": "Sell me this condo",
+   "note": "Century Elites recruitment 01. CTA: DM \"JOIN\"."
+  },
+  "r-2026-12-10": {
+   "cat": "list",
+   "title": "Damansara Heights · Sunday, natural cut",
+   "note": "38s, your clips with Andrew voice-over and small synced subtitles. CTA: DM \"DC\"."
+  },
+  "r-2026-12-12": {
+   "cat": "list",
+   "title": "Cyberjaya shop lots for rent",
+   "note": "From RM5,500/month. CTA: DM \"SHOPLOT\"."
+  },
+  "r-2026-12-01": {
+   "cat": "edu",
+   "title": "Loft Park 02 · Rent vs own",
+   "note": "Education series. CTA: DM \"RUMAH\"."
+  },
+  "r-2026-12-02": {
+   "cat": "list",
+   "title": "Bukit Tunku · RM28M mansion",
+   "note": "53s premium cut with your footage, 14,000 sq ft, freehold, ready to move in. CTA: DM \"LUXURY\"."
+  },
+  "r-2026-12-03": {
+   "cat": "recruit",
+   "title": "Two Mondays",
+   "note": "Century Elites recruitment 02. CTA: DM \"JOIN\"."
+  },
+  "r-2026-12-04": {
+   "cat": "list",
+   "title": "Jalan Ampang under RM450K?!",
+   "note": "57s emotional selling cut: family living room, feng shui kitchen, location, investment. Strong 3D, House 02. From RM430K. CTA: DM \"AMPANG\"."
+  },
+  "r-2026-12-06": {
+   "cat": "edu",
+   "title": "Loft Park 03 · Why Cyberjaya",
+   "note": "Education series. CTA: DM \"CJ400\"."
+  },
+  "r-2026-12-08-dcb": {
+   "cat": "list",
+   "title": "Damansara Heights · luxury + location",
+   "note": "49s with your clips (bedroom, pool, MRT walkway). CTA: DM \"DC\"."
+  },
+  "r-2026-12-09-cjsa": {
+   "cat": "list",
+   "title": "Cyberjaya · serviced apartment walkthrough",
+   "note": "25s walkthrough. CTA: DM \"DPULZE\"."
+  },
+  "r-2026-12-10-cjsoho": {
+   "cat": "list",
+   "title": "Cyberjaya · SOHO investor cut",
+   "note": "36s 3D dual-key cut: gold keys, two tenants, one unit. Extra lunchtime reel, Sat 12 Dec 1pm. CTA: DM \"SOHO\"."
+  },
+  "r-2026-12-05-luxe": {
+   "cat": "list",
+   "title": "Cyberjaya SOHO · luxe 3D walkthrough",
+   "note": "56s: drone reveal, dive into the unit, AI walk-in, 3D room tour, D'Pulze Mall map. Facebook + Instagram + TikTok. CTA: DM \"TOUR\". Approved."
+  },
+  "r-2026-12-07-avan3d": {
+   "cat": "list",
+   "title": "Cyberjaya MRT-linked · 3D tour",
+   "note": "48s: drone over the MRT, dive into the unit, rooms turn like a 3D cube, 3D city map (<100M link bridge, 13 stops to TRX). Facebook + Instagram + TikTok. CTA: DM \"MRT\". Approved."
+  },
+  "r-2026-12-08-dh3d": {
+   "cat": "list",
+   "title": "Damansara Heights · luxury suites 3D",
+   "note": "59s: 3D night-city fly-in to the open lanai, private lift lobby, 4,000+ sq ft, 4 en-suites, 3D location (mall below, MRT bridge). Facebook + Instagram + TikTok. CTA: DM \"DH\". Approved."
+  },
+  "r-2026-12-05-lowbudget": {
+   "cat": "engage",
+   "title": "Low budget V · housewives clip + 3D agent skit",
+   "note": "62s extra reel, Fri 4 Dec 1pm: reunion clip (Hayu credit in caption, word bleeped) → 3D agent: \"low budget [BEEP]… home next to the MRT under RM400K\", Cyberjaya MRT breakdown, outro. Facebook + Instagram + TikTok. CTA: DM \"MRT\". Approved."
+  },
+  "r-2026-12-09-sewa": {
+   "cat": "engage",
+   "title": "Sewa naik lagi?! · landlord skit",
+   "note": "32s animated skit: landlord WhatsApps a rent hike, RM216K over 10 years, keys → buy instead. Extra lunchtime reel, Thu 10 Dec 1pm. Facebook + Instagram. CTA: DM \"SEWA\". Approved."
+  },
+  "r-2026-12-11-nextyear": {
+   "cat": "engage",
+   "title": "Next year, Ma · family chat skit",
+   "note": "32s animated skit: Mak asks every Raya, \"next year\", price climbs RM350K → RM420K, best time is now. Facebook + Instagram. CTA: DM \"RUMAH\". Approved."
+  },
+  "r-2026-12-10-bangsar": {
+   "cat": "list",
+   "title": "Bangsar · 1-bedroom premium",
+   "note": "38.5s premium ad: rent receipts hook, lights-on reveal, price + monthly, LRT map. CTA: DM \"BANGSAR\". Approved."
+  },
+  "r-2026-12-12-titiwangsa": {
+   "cat": "list",
+   "title": "Titiwangsa · home slides out of the tower",
+   "note": "46.5s real 3D: home slides out of the tower, opens up, turns into the real show unit, RM420K, 436 homes. Facebook + Instagram. CTA: DM \"TITIWANGSA\". Approved."
+  },
+  "r-2026-12-12-cybermap": {
+   "cat": "list",
+   "title": "Cyberjaya · real map, day to night",
+   "note": "40.5s real-map 3D: empty land, two towers rise, mall, rooftop pool, sunset to night, show unit, RM377K, 100 early-bird units. Facebook + Instagram + TikTok. CTA: DM \"CYBER\". Approved."
+  },
+  "r-2026-12-16-cjlanded": {
+   "cat": "list",
+   "title": "Cyberjaya · landed home from RM750K",
+   "note": "50.5s real 3D: gable terrace row, roof lifts to the real floor plan, real show house photos, lake park, dusk price. Facebook + Instagram + YouTube + TikTok. CTA: DM \"CYBERJAYA\". Approved."
+  }
+ },
+ "planned": [
+  {
+   "date": "2026-12-11",
+   "cat": "bts",
+   "title": "Team night (your clips)",
+   "note": "Natural cut, light text. Send your clips.",
+   "status": "film"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "list",
+   "title": "Bukit Tunku · what does RM28M get you?",
+   "note": "Longer cut. CTA: DM \"LUXURY\".",
+   "status": "make"
+  },
+  {
+   "date": "2026-12-13",
+   "cat": "engage",
+   "title": "Sewa atau beli? (your clips)",
+   "note": "Poll / Q&A. Send your clips.",
+   "status": "film"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "edu",
+   "title": "Loft Park 05 · Three mistakes",
+   "note": "Education series. Check: names the development.",
+   "status": "make"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "recruit",
+   "title": "The payslip",
+   "note": "Century Elites recruitment 03. Needs the new end card first.",
+   "status": "make"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "list",
+   "title": "Cyberjaya shop lots · open your own shop in 2027",
+   "note": "Longer cut. CTA: DM \"SHOPLOT\".",
+   "status": "make"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "bts",
+   "title": "Open: viewing day, team, new listings",
+   "note": "Kept free for your own clips and new listings.",
+   "status": "film"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "edu",
+   "title": "Loft Park 04 · Your home pays you",
+   "note": "Education series. Check: names the development.",
+   "status": "make"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "recruit",
+   "title": "The rookie",
+   "note": "Century Elites recruitment 04. Needs the new end card first.",
+   "status": "make"
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "bts",
+   "title": "Christmas (your clips)",
+   "note": "Send clips.",
+   "status": "film"
+  },
+  {
+   "date": "2026-12-31",
+   "cat": "edu",
+   "title": "Loft Park 06 · What if you waited",
+   "note": "New Year's Eve: \"another year of rent?\" Check: names the development.",
+   "status": "make"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "recruit",
+   "title": "Wake-up call",
+   "note": "New year, new career. Needs the new end card; \"POLYGON!\" chant to change?",
+   "status": "make"
+  }
+ ]
 }
