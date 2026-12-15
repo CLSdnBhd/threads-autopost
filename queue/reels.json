@@ -244,7 +244,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -260,6 +261,13 @@
           "id": "18104172257654408",
           "permalink": "https://www.instagram.com/reel/DgaHC2VhmS1/",
           "posted_at": "2026-12-01 21:41"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "at9OJLWvV0s",
+          "permalink": "https://youtube.com/shorts/at9OJLWvV0s",
+          "posted_at": "2026-12-15 14:57",
+          "note": "backfill"
         }
       },
       "error": null
@@ -280,7 +288,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -296,6 +305,13 @@
           "id": "17915820735578976",
           "permalink": "https://www.instagram.com/reel/Dgcm4kHKry_/",
           "posted_at": "2026-12-02 20:58"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "TM2FewXkYlc",
+          "permalink": "https://youtube.com/shorts/TM2FewXkYlc",
+          "posted_at": "2026-12-15 14:58",
+          "note": "backfill"
         }
       },
       "error": null
@@ -316,7 +332,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -332,6 +349,13 @@
           "id": "17907995544608221",
           "permalink": "https://www.instagram.com/reel/DgfG-C2hSkI/",
           "posted_at": "2026-12-03 20:17"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "9rYuYGBRU1A",
+          "permalink": "https://youtube.com/shorts/9rYuYGBRU1A",
+          "posted_at": "2026-12-15 14:58",
+          "note": "backfill"
         }
       },
       "error": null
@@ -354,7 +378,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -370,6 +395,13 @@
           "id": "17914570623305351",
           "permalink": "https://www.instagram.com/reel/Dghr30Tzi4G/",
           "posted_at": "2026-12-04 20:18"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "zLBUWdxljiU",
+          "permalink": "https://youtube.com/shorts/zLBUWdxljiU",
+          "posted_at": "2026-12-15 15:00",
+          "note": "backfill"
         }
       },
       "error": null
