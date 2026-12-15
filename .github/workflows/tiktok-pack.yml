@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: "17 3 * * *"  # 11:17 AM MYT
     - cron: "47 4 * * *"  # 12:47 PM MYT (back-up)
+  # Push kick/tiktok to run it right away.
+  push:
+    branches: [main]
+    paths: ["kick/tiktok"]
   workflow_dispatch:
     inputs:
       force:
