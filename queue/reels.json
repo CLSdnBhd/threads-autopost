@@ -975,7 +975,8 @@
       "status": "queued",
       "results": {},
       "note": "14 Dec: Calvin liked it, chose 16 Dec 8pm. TikTok scheduled manually.",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     },
     {
       "id": "r-2026-12-17-gaji5k",
@@ -999,7 +1000,7 @@
       "approved": true,
       "status": "queued",
       "results": {},
-      "note": "16 Dec: Calvin said queue it for 17 Dec. TikTok scheduled manually.",
+      "note": "16 Dec: Calvin said queue it for 17 Dec. He posts TikTok himself.",
       "error": null
     }
   ]

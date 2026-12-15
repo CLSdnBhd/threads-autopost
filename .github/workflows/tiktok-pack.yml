@@ -1,0 +1,50 @@
+name: Daily TikTok pack to Telegram
+
+# Every day, sends Calvin today's reel + caption on Telegram so he can post it on TikTok himself.
+# Two tries because GitHub schedules can be late or skipped; only one pack is sent per day.
+
+on:
+  schedule:
+    - cron: "17 3 * * *"  # 11:17 AM MYT
+    - cron: "47 4 * * *"  # 12:47 PM MYT (back-up)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Send again even if today's pack already went out"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-pack
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg (only used to shrink videos over 49 MB)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Send pack
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then python3 poster/tiktok_pack.py --force; else python3 poster/tiktok_pack.py; fi
+      - name: Remember today was sent
+        run: |
+          git config user.name "threads-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue/tiktok_sent.json
+          git diff --cached --quiet || (git commit -m "TikTok pack sent [skip ci]" && git pull --rebase && git push)
