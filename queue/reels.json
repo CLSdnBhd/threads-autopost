@@ -665,7 +665,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -681,6 +682,13 @@
           "id": "18664013644022730",
           "permalink": "https://www.instagram.com/reel/Dg1hKCjIVf2/",
           "posted_at": "2026-12-12 13:09"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "CI6BAUun3O4",
+          "permalink": "https://youtube.com/shorts/CI6BAUun3O4",
+          "posted_at": "2026-12-17 03:37",
+          "note": "backfill"
         }
       },
       "note": "Calvin: discard this reel (10 Dec) | v4 11 Dec: Calvin asked less shake, more 3D, fly-ins/outs, floating text | v6 11 Dec: Calvin approved dual-key two-tenant cut (Aiman + Mei) for Fri 11 Dec 20:00 | v7 11 Dec: Calvin \"i love it\"; fixed own-door claim (plan shows one inner door) | 11 Dec: Calvin moved it to 12 Dec (swapped with Titiwangsa, 13:00)",
@@ -727,7 +735,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -743,6 +752,13 @@
           "id": "18353134798259562",
           "permalink": "https://www.instagram.com/reel/DgweU1-hGS8/",
           "posted_at": "2026-12-10 14:08"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "RlDMBeKplgg",
+          "permalink": "https://youtube.com/shorts/RlDMBeKplgg",
+          "posted_at": "2026-12-17 03:37",
+          "note": "backfill"
         }
       },
       "error": null
@@ -800,7 +816,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -816,6 +833,13 @@
           "id": "18140058889726495",
           "permalink": "https://www.instagram.com/reel/DgxIiqihwSl/",
           "posted_at": "2026-12-10 20:17"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "RnL8J386WC0",
+          "permalink": "https://youtube.com/shorts/RnL8J386WC0",
+          "posted_at": "2026-12-17 03:37",
+          "note": "backfill"
         }
       },
       "note": "Calvin approved video + confirmed RM785K price, asked to queue (10 Dec)",
@@ -837,7 +861,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -853,6 +878,13 @@
           "id": "18135738154696290",
           "permalink": "https://www.instagram.com/reel/DgztTtPqnqD/",
           "posted_at": "2026-12-11 20:17"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "qbx1p62b18Y",
+          "permalink": "https://youtube.com/shorts/qbx1p62b18Y",
+          "posted_at": "2026-12-17 03:37",
+          "note": "backfill"
         }
       },
       "note": "Calvin: \"i love it\" + \"queue it to post on dec 12\" (11 Dec). No time given; 13:00 used because 20:00 already has the approved Cyberjaya Type A reel. | 11 Dec: Calvin moved it to tonight 11 Dec 20:00",
