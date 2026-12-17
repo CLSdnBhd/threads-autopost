@@ -780,7 +780,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -796,6 +797,13 @@
           "id": "18123076952046590",
           "permalink": "https://www.instagram.com/reel/Dg423dbOJZ4/",
           "posted_at": "2026-12-13 20:16"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "COHqToyinK4",
+          "permalink": "https://youtube.com/shorts/COHqToyinK4",
+          "posted_at": "2026-12-18 00:00",
+          "note": "backfill"
         }
       },
       "error": null
@@ -906,7 +914,8 @@
       ],
       "platforms": [
         "facebook",
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "approved": true,
       "status": "posted",
@@ -922,6 +931,13 @@
           "id": "17930494653199966",
           "permalink": "https://www.instagram.com/reel/Dg2SOJ7N8Q8/",
           "posted_at": "2026-12-12 20:18"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "BJwEFvz-zpQ",
+          "permalink": "https://youtube.com/shorts/BJwEFvz-zpQ",
+          "posted_at": "2026-12-18 00:00",
+          "note": "backfill"
         }
       },
       "note": "11 Dec: Calvin \"ok good, queue to post this tomorrow 8pm, i like this\"",
