@@ -1141,8 +1141,27 @@
         "youtube"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "2211287089464314",
+          "permalink": "https://www.facebook.com/reel/2211287089464314",
+          "posted_at": "2026-12-18 20:14"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18423306790086289",
+          "permalink": "https://www.instagram.com/reel/DhFumW7TzMF/",
+          "posted_at": "2026-12-18 20:14"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "ODUvvwmjPPA",
+          "permalink": "https://youtube.com/shorts/ODUvvwmjPPA",
+          "posted_at": "2026-12-18 20:14"
+        }
+      },
       "note": "16 Dec: Calvin moved it from 19 to 18 Dec. He posts TikTok himself.",
       "error": null
     },
