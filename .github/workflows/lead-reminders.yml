@@ -1,0 +1,50 @@
+name: IG lead reminders to Telegram
+
+# "Reply later" reminders for Instagram DM leads captured in the PP Property Matcher.
+# The sync step (cloud routine "IG lead reminder sync") force-pushes the encrypted
+# kick/ig_leads.json to branch claude/leads; this runs on that push and every 15 min,
+# and sends each lead that is due. Details decrypt with the LEADS_PRIVATE_KEY secret;
+# without it Calvin gets a "lead due" ping with no details.
+
+on:
+  push:
+    branches: [claude/leads]
+    paths: [kick/ig_leads.json]
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lead-reminders
+  cancel-in-progress: false
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Get the latest encrypted lead list
+        run: |
+          git fetch -q origin claude/leads || true
+          git show origin/claude/leads:kick/ig_leads.json > "$RUNNER_TEMP/ig_leads.json" 2>/dev/null || echo '{"leads":[]}' > "$RUNNER_TEMP/ig_leads.json"
+      - name: Send due reminders
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LEADS_PRIVATE_KEY: ${{ secrets.LEADS_PRIVATE_KEY }}
+        run: python3 poster/lead_reminders.py send --file "$RUNNER_TEMP/ig_leads.json"
+      - name: Remember what was sent
+        run: |
+          git config user.name "threads-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          [ -f queue/ig_leads_sent.json ] || exit 0
+          git add queue/ig_leads_sent.json
+          git diff --cached --quiet || (git commit -m "Lead reminders: update sent list [skip ci]" && git pull --rebase && git push)
