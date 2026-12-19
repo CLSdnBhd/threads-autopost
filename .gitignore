@@ -7,5 +7,3 @@ queue/review.html
 __pycache__/
 tools/.venv/
 client_secret*.json
-# IG lead reminders: only ever committed (encrypted) on branch claude/leads
-kick/ig_leads.json
