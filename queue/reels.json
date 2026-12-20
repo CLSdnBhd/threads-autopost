@@ -1187,8 +1187,27 @@
         "youtube"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "4130335927269816",
+          "permalink": "https://www.facebook.com/reel/4130335927269816",
+          "posted_at": "2026-12-20 20:12"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18455852266182821",
+          "permalink": "https://www.instagram.com/reel/DhK4IahK34t/",
+          "posted_at": "2026-12-20 20:14"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "Ibqhv1wCoLA",
+          "permalink": "https://youtube.com/shorts/Ibqhv1wCoLA",
+          "posted_at": "2026-12-20 20:14"
+        }
+      },
       "note": "Approved by Calvin 16 Dec. He posts TikTok himself.",
       "error": null
     },
