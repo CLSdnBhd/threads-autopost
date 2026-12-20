@@ -60,3 +60,13 @@ then Serious… and Live view to fill. After the first report, shift the mix tow
 - Order: wow shot → living → bedroom → kitchen → bathroom → facilities → view at night.
 - 7–15 photos. Skip blurry, dark, or duplicate angles.
 - The same listing can return after 10+ days with a different formula and a different cover.
+
+## Reach style (trial from 21 Dec 2026, approved by Calvin) - takes priority over the rules above
+
+Calvin's own handwritten posts (Jan-Jun 2026) got 17K-50K views; the 7-formula posts got 30-316. So:
+- 1-3 short lines that make people comment: guess the price, guess the area, pick one, or rent vs buy. Facts must be true.
+- 2-5 photos. Real exteriors and landed homes are good covers.
+- `reply` and `link` empty: no automatic sales reply. Calvin answers comments himself.
+- Every post has an `answer`: price, key facts and wa.me link, no development names. Telegram sends it with each comment alert, ready to paste.
+- One post a day at 1 PM, plus one or two "pilih satu" posts a week at 8 PM.
+- After 27 Dec: compare views, comments and WhatsApp leads with the old style before planning more.

@@ -102,6 +102,13 @@ def main():
             print(msg + "\n---")
             if not dry:
                 telegram(msg)
+            if p.get("answer"):  # sent on its own so Calvin can long-press, copy and paste it
+                print("ready answer:\n" + p["answer"] + "\n---")
+                if not dry:
+                    try:
+                        telegram(p["answer"])
+                    except Exception as e:  # the alert itself already went out
+                        print(f"  couldn't send the ready answer: {e}")
         print(f"{len(new)} new replies.")
 
     if not dry:
