@@ -1213,7 +1213,6 @@
     },
     {
       "id": "r-2026-12-23-pilih",
-      "tiktok": "scheduled",
       "slot": "2026-12-23 20:00",
       "pillar": "edu",
       "title": "New launch or subsale? (45s, DM PILIH)",
@@ -1420,7 +1419,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 23 Dec (\"i love it, queue it\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     },
     {
       "id": "r-2026-12-27-umur",
@@ -1445,7 +1445,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 23 Dec (\"i love it, queue it\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     }
   ]
 }
