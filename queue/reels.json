@@ -1328,8 +1328,27 @@
         "youtube"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1147686184768951",
+          "permalink": "https://www.facebook.com/reel/1147686184768951",
+          "posted_at": "2026-12-22 20:11"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18110794949565889",
+          "permalink": "https://www.instagram.com/reel/DhQBeDANhGx/",
+          "posted_at": "2026-12-22 20:11"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "7Z-zKCQAsh4",
+          "permalink": "https://youtube.com/shorts/7Z-zKCQAsh4",
+          "posted_at": "2026-12-22 20:11"
+        }
+      },
       "note": "Approved by Calvin 17 Dec. He posts TikTok himself. 22 Dec: moved from 28 Dec to tonight; Calvin asked for a reel tonight and let Claude pick.",
       "error": null
     },
