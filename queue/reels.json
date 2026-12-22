@@ -1471,7 +1471,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 23 Dec (\"i only like dua and bilik\", then \"queue\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     },
     {
       "id": "r-2026-12-30-bilik",
@@ -1496,7 +1497,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 23 Dec (\"i only like dua and bilik\", then \"queue\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     }
   ]
 }
