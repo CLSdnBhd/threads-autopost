@@ -1231,10 +1231,10 @@
         "instagram",
         "youtube"
       ],
-      "approved": true,
-      "status": "queued",
+      "approved": false,
+      "status": "removed",
       "results": {},
-      "note": "Approved by Calvin 16 Dec. He posts TikTok himself.",
+      "note": "Approved by Calvin 16 Dec. He posts TikTok himself. 23 Dec: taken off; replaced by r-2026-12-23-kereta at Calvin's request.",
       "error": null
     },
     {
@@ -1395,6 +1395,56 @@
         }
       },
       "note": "Approved by Calvin 21 Dec: \"queue to post this video today\".",
+      "error": null
+    },
+    {
+      "id": "r-2026-12-23-kereta",
+      "slot": "2026-12-23 20:00",
+      "pillar": "edu",
+      "title": "Car or home first? Both RM1,400 a month (37s, DM KERETA)",
+      "video": "reels/videos/r-2026-12-23-kereta.mp4",
+      "caption": "Kereta RM1,400 sebulan. Rumah pun RM1,400 sebulan. Mana satu korang beli dulu? 👀\n\n9 tahun nanti:\n🚗 Kereta: dah bayar ~RM150K, nilai tinggal ~RM40K\n🏠 Rumah: ~RM75K dah jadi milik korang\n\nYang ramai tak tahu: ambil loan kereta dulu, bank boleh potong home loan korang sampai ~RM300K 😳\n\nJadi rumah dulu, baru kereta. Mula dengan new project, bayar ikut progress masa dia dibina.\n\nKorang team kereta dulu atau rumah dulu? Komen 👇\nDM aku \"KERETA\" dengan gaji korang, aku carikan new project yang sesuai, free 📲\n*Contoh: kereta RM130K, 10% deposit, 3% flat, 9 tahun. Rumah RM340K, 10% deposit, 4.2%, 35 tahun, harga tak berubah. Nilai kereta anggaran kasar. Setiap bank kira lain-lain, tertakluk kelulusan. Visual 3D untuk ilustrasi.",
+      "hashtags": [
+        "#kereta",
+        "#belirumah",
+        "#rumahpertama",
+        "#propertymalaysia",
+        "#caricalvin"
+      ],
+      "platforms": [
+        "facebook",
+        "instagram",
+        "youtube"
+      ],
+      "approved": true,
+      "status": "queued",
+      "results": {},
+      "note": "Approved by Calvin 23 Dec (\"i love it, queue it\").",
+      "error": null
+    },
+    {
+      "id": "r-2026-12-27-umur",
+      "slot": "2026-12-27 20:00",
+      "pillar": "edu",
+      "title": "Same house, RM1,000 more a month: age and home loans (40s, DM UMUR)",
+      "video": "reels/videos/r-2026-12-27-umur.mp4",
+      "caption": "Rumah sama. Harga sama. Kenapa dia bayar RM1,000 lebih setiap bulan? 👀\n\n🟢 Umur 35: RM1,637 sebulan\n🟡 Umur 45: RM1,940 sebulan\n🔴 Umur 55: RM2,699 sebulan\n\nSebab kebanyakan home loan kena habis sebelum umur 70. Lagi lama tunggu, loan lagi pendek, bulanan lagi tinggi 😮\n\nSebab tu mula sekarang dengan new project. Bayar ikut progress masa dia dibina.\n\nUmur korang berapa sekarang? Komen 👇\nDM aku \"UMUR\" dengan umur dan gaji korang, aku shortlist new project yang sesuai, free 📲\n*Contoh rumah RM400K, 90% loan, 4.2%. Biasanya maksimum 35 tahun atau umur 70, ikut mana dulu. Setiap bank berbeza, tertakluk kelulusan. Visual 3D untuk ilustrasi.",
+      "hashtags": [
+        "#homeloan",
+        "#belirumah",
+        "#rumahpertama",
+        "#propertymalaysia",
+        "#caricalvin"
+      ],
+      "platforms": [
+        "facebook",
+        "instagram",
+        "youtube"
+      ],
+      "approved": true,
+      "status": "queued",
+      "results": {},
+      "note": "Approved by Calvin 23 Dec (\"i love it, queue it\").",
       "error": null
     }
   ]
