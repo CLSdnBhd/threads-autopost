@@ -1416,8 +1416,27 @@
         "youtube"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1856854255522201",
+          "permalink": "https://www.facebook.com/reel/1856854255522201",
+          "posted_at": "2026-12-23 20:13"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "17935339620428539",
+          "permalink": "https://www.instagram.com/reel/DhSmfzFgN-h/",
+          "posted_at": "2026-12-23 20:13"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "ORLr4b4AC8s",
+          "permalink": "https://youtube.com/shorts/ORLr4b4AC8s",
+          "posted_at": "2026-12-23 20:14"
+        }
+      },
       "note": "Approved by Calvin 23 Dec (\"i love it, queue it\").",
       "error": null,
       "tiktok": "scheduled"
