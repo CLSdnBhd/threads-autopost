@@ -696,7 +696,6 @@
     },
     {
       "id": "r-2026-12-08-dcb",
-      "tiktok": "scheduled",
       "slot": "2026-12-29 20:00",
       "pillar": "listing",
       "title": "Damansara Heights · luxury + location (49s, with clips)",
@@ -715,9 +714,10 @@
         "instagram",
         "youtube"
       ],
-      "approved": true,
-      "status": "queued",
-      "results": {}
+      "approved": false,
+      "status": "removed",
+      "results": {},
+      "note": "23 Dec: deleted at Calvin's request; replaced by r-2026-12-29-pencen."
     },
     {
       "id": "r-2026-12-09-sewa",
@@ -1499,6 +1499,31 @@
       "note": "Approved by Calvin 23 Dec (\"i only like dua and bilik\", then \"queue\").",
       "error": null,
       "tiktok": "scheduled"
+    },
+    {
+      "id": "r-2026-12-29-pencen",
+      "slot": "2026-12-29 20:00",
+      "pillar": "edu",
+      "title": "Who pays you when you stop working? (36s, DM PENCEN)",
+      "video": "reels/videos/r-2026-12-29-pencen.mp4",
+      "caption": "Bila korang dah berhenti kerja, siapa yang bayar korang setiap bulan? 👀\n\n👴 Umur 60: gaji berhenti\n🏠 Umur 30: beli satu new project, sewakan\n💰 Sewa tolong bayar loan, setiap tahun hutang makin kecil\n✅ Umur 65: loan RM0\n👉 Lepas tu, sewa masuk poket korang\n\nRahsianya pilih project yang betul. Itu kerja aku.\n\nUmur korang berapa sekarang? Komen 👇\nDM aku \"PENCEN\" dengan umur dan gaji korang, aku carikan yang pertama, free 📲\n*Contoh: rumah RM400K, 10% deposit, 4.2%, 35 tahun = RM1,637 sebulan. Contoh sewa RM1,500, korang tambah bakinya. Sewa dan penyewa tak dijamin. Belum kira maintenance, repair, cukai dan bulan tanpa penyewa. New project hanya boleh disewakan lepas dapat kunci. Tertakluk kelulusan bank. Visual 3D untuk ilustrasi.",
+      "hashtags": [
+        "#pencen",
+        "#belirumah",
+        "#rumahpertama",
+        "#propertymalaysia",
+        "#caricalvin"
+      ],
+      "platforms": [
+        "facebook",
+        "instagram",
+        "youtube"
+      ],
+      "approved": true,
+      "status": "queued",
+      "results": {},
+      "note": "Approved by Calvin 23 Dec (\"i like this one\", then \"change to 29 dec\").",
+      "error": null
     }
   ]
 }
