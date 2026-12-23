@@ -1550,7 +1550,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 23 Dec (\"okay i love both\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     },
     {
       "id": "r-2026-12-31-azam",
@@ -1576,7 +1577,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 23 Dec (\"okay i love both\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     }
   ]
 }
