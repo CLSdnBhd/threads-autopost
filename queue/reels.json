@@ -1487,11 +1487,13 @@
         "youtube"
       ],
       "approved": true,
-      "status": "partial",
+      "status": "posted",
       "results": {
         "facebook": {
-          "status": "error",
-          "error": "Meta API 400 on https://graph.facebook.com/v21.0/1622678406569503: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1622678406569503' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AMxVIwx9f9Ju4VH2cFny2dP\"}}"
+          "status": "posted",
+          "id": "2728142457656197",
+          "permalink": "https://www.facebook.com/reel/2728142457656197",
+          "posted_at": "2026-12-25 01:59"
         },
         "instagram": {
           "status": "posted",
@@ -1507,7 +1509,7 @@
         }
       },
       "note": "Approved by Calvin 23 Dec (\"i only like dua and bilik\", then \"queue\").",
-      "error": "Meta API 400 on https://graph.facebook.com/v21.0/1622678406569503: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1622678406569503' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AMxVIwx9f9Ju4VH2cFny2dP\"}}",
+      "error": null,
       "tiktok": "scheduled"
     },
     {
