@@ -142,7 +142,11 @@ def post_instagram(post, video, token, ig_id):
             raise RuntimeError("Instagram still processing after 10 min")
         time.sleep(10)
     mid = call("POST", f"{GRAPH}/{ig_id}/media_publish", {"creation_id": cid}, token)["id"]
-    link = call("GET", f"{GRAPH}/{mid}", {"fields": "permalink"}, token).get("permalink")
+    try:
+        link = call("GET", f"{GRAPH}/{mid}", {"fields": "permalink"}, token).get("permalink")
+    except Exception as e:  # already published: a missing link must not cause a second post
+        print(f"  instagram posted, but its link could not be read: {str(e)[:120]}")
+        link = None
     return mid, link
 
 
@@ -150,17 +154,33 @@ def post_facebook(post, video, token, page_id):
     s = call("POST", f"{GRAPH}/{page_id}/video_reels", {"upload_phase": "start"}, token)
     vid = s["video_id"]
     upload_bytes(s.get("upload_url") or f"https://rupload.facebook.com/video-upload/{V}/{vid}", video, token)
-    call("POST", f"{GRAPH}/{page_id}/video_reels", {
-        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-        "description": full_caption(post)}, token)
-    start = time.time()
+    # From here Facebook may already have published the reel. Only a clear "no" from
+    # Facebook may raise: raising makes a later run post it again (double post, 24 Dec 2026).
+    try:
+        call("POST", f"{GRAPH}/{page_id}/video_reels", {
+            "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+            "description": full_caption(post)}, token)
+    except Exception as e:
+        if str(e).startswith("Meta API 4"):
+            raise  # Facebook refused it, so nothing was published
+        print(f"  facebook publish answer unclear, checking the reel instead: {str(e)[:120]}")
+    start, confirmed, last = time.time(), False, ""
     while time.time() - start < 600:
-        st = call("GET", f"{GRAPH}/{vid}", {"fields": "status"}, token).get("status", {})
+        try:
+            st = call("GET", f"{GRAPH}/{vid}", {"fields": "status"}, token).get("status", {})
+        except Exception as e:  # a failed check says nothing about the reel: check again
+            st, last = {}, str(e)[:120]
+            print(f"  facebook status check failed, trying again: {last}")
         if st.get("video_status") in ("ready", "published") or st.get("publishing_phase", {}).get("status") == "complete":
+            confirmed = True
             break
         if st.get("video_status") == "error":
             raise RuntimeError(f"Facebook processing error: {st}")
         time.sleep(10)
+    if not confirmed:
+        print(f"  facebook: could not confirm the reel is live. {last}")
+        tg(f"⚠️ Facebook didn't confirm this reel is live: {post.get('title')}\n"
+           f"Please check: https://www.facebook.com/reel/{vid}\nI won't post it again, to avoid a double post.")
     return vid, f"https://www.facebook.com/reel/{vid}"
 
 
