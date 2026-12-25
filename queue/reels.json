@@ -1585,8 +1585,27 @@
         "youtube"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1202637625432830",
+          "permalink": "https://www.facebook.com/reel/1202637625432830",
+          "posted_at": "2026-12-25 20:12"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18132831286846081",
+          "permalink": "https://www.instagram.com/reel/DhXwC7thQyG/",
+          "posted_at": "2026-12-25 20:13"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "Z4DrSUh3RJk",
+          "permalink": "https://youtube.com/shorts/Z4DrSUh3RJk",
+          "posted_at": "2026-12-25 20:13"
+        }
+      },
       "note": "Approved by Calvin 23 Dec (\"okay i love both\").",
       "error": null,
       "tiktok": "scheduled"
