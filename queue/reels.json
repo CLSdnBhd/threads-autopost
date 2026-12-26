@@ -1661,7 +1661,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 26 Dec (\"Queue both\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     },
     {
       "id": "r-2027-01-01-teka",
@@ -1687,7 +1688,8 @@
       "status": "queued",
       "results": {},
       "note": "Approved by Calvin 26 Dec (\"Queue both\").",
-      "error": null
+      "error": null,
+      "tiktok": "scheduled"
     }
   ]
 }
