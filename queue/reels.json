@@ -1570,8 +1570,27 @@
         "youtube"
       ],
       "approved": true,
-      "status": "queued",
-      "results": {},
+      "status": "posted",
+      "results": {
+        "facebook": {
+          "status": "posted",
+          "id": "1969078417590632",
+          "permalink": "https://www.facebook.com/reel/1969078417590632",
+          "posted_at": "2026-12-30 20:12"
+        },
+        "instagram": {
+          "status": "posted",
+          "id": "18153843673585836",
+          "permalink": "https://www.instagram.com/reel/DhkoA9ZOp8O/",
+          "posted_at": "2026-12-30 20:13"
+        },
+        "youtube": {
+          "status": "posted",
+          "id": "Bmi7Hx1ncys",
+          "permalink": "https://youtube.com/shorts/Bmi7Hx1ncys",
+          "posted_at": "2026-12-30 20:13"
+        }
+      },
       "note": "Approved by Calvin 23 Dec (\"i only like dua and bilik\", then \"queue\").",
       "error": null,
       "tiktok": "scheduled"
