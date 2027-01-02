@@ -404,8 +404,9 @@
       "reply": "",
       "link": "",
       "approved": true,
-      "status": "queued",
-      "answer": "1️⃣ Penthouse KLCC: freehold, 4+1 bilik, fully furnished, RM18 juta.\n2️⃣ Banglo Dengkil: 5,200 sq ft, RM3.8 juta 😊\nWhatsApp terus untuk floor plan & viewing 👉 wa.me/60175495418"
+      "status": "error",
+      "answer": "1️⃣ Penthouse KLCC: freehold, 4+1 bilik, fully furnished, RM18 juta.\n2️⃣ Banglo Dengkil: 5,200 sq ft, RM3.8 juta 😊\nWhatsApp terus untuk floor plan & viewing 👉 wa.me/60175495418",
+      "error": "Threads API 400 on me/threads: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_subcode\":4279004,\"is_transient\":false,\"error_user_msg\":\"The children with IDs 18002196159115679 are invalid, nonexistent, or expired.\",\"error_user_title\":\"Invalid Carousel Children\",\"fbtrace_id\":\"AtgLqd8PCASTOtPoiOAGccx\"}}"
     },
     {
       "id": "2027-01-03-am",
